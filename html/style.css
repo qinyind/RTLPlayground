@@ -497,3 +497,18 @@ input[type="file"]::file-selector-button { margin-right: 10px; padding: 6px 10px
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; }
 }
+
+select { text-align-last: right; font-family: monospace; }
+option { direction: rtl; font-family: sans-serif; }
+#vlanTable td { text-align: left; }
+
+.l2sort { cursor: pointer; user-select: none; }
+.l2sort:hover { text-decoration: underline; }
+.l2arrow { opacity: 0.55; font-size: 0.85em; }
+.l2filter {
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 6px;
+  font-weight: normal;
+  font-size: 0.9em;
+}

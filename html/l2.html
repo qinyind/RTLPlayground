@@ -20,9 +20,19 @@
       </section>
       <div class="info-banner"><span class="banner-icon">i</span><div><strong data-i18n="l2_learning_title">MAC learning is active</strong><p data-i18n="l2_learning_description">The forwarding database refreshes automatically. Static entries can be removed from the action column.</p></div></div>
       <section class="panel table-panel">
-        <div class="panel-heading"><div><h2 data-i18n="l2_table_heading">MAC Address Table</h2><p data-i18n="l2_table_description">Dynamic and static forwarding entries</p></div><span class="table-meta" data-i18n="ui_auto_refresh">Auto refresh</span></div>
+        <div class="panel-heading"><div><h2 data-i18n="l2_table_heading">MAC Address Table</h2><p data-i18n="l2_table_description">Dynamic and static forwarding entries</p></div><span class="table-meta"><span data-i18n="l2_shown">Shown:</span> <span id="l2count">-</span></span></div>
         <table id="l2table">
-          <tr> <th data-i18n="l2_col_port">Port</th> <th>MAC</th> <th>VLAN</th> <th data-i18n="l2_col_type">Type</th> <th data-i18n="l2_col_remove">Remove Entry</th></tr>
+          <tr>
+            <th><span class="l2sort" onclick="l2SortBy('port')"><span data-i18n="l2_col_port">Port</span><span id="l2a_port" class="l2arrow"></span></span><br>
+                <input id="l2f_port" class="l2filter" oninput="l2FilterChanged()" size="5"></th>
+            <th><span class="l2sort" onclick="l2SortBy('mac')">MAC<span id="l2a_mac" class="l2arrow"></span></span><br>
+                <input id="l2f_mac" class="l2filter" oninput="l2FilterChanged()" size="14"></th>
+            <th><span class="l2sort" onclick="l2SortBy('vlan')">VLAN<span id="l2a_vlan" class="l2arrow"></span></span><br>
+                <input id="l2f_vlan" class="l2filter" oninput="l2FilterChanged()" size="5"></th>
+            <th><span class="l2sort" onclick="l2SortBy('type')"><span data-i18n="l2_col_type">Type</span><span id="l2a_type" class="l2arrow"></span></span><br>
+                <input id="l2f_type" class="l2filter" oninput="l2FilterChanged()" size="8"></th>
+            <th data-i18n="l2_col_remove">Remove Entry</th>
+          </tr>
         </table>
       </section>
       <script src="/l2.js"></script>
